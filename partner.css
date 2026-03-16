@@ -1,0 +1,41 @@
+.formsection{
+  background-color:beige;
+  width: 80%;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 10px;
+}
+.formsection fieldset{
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.formsection input,
+.formsection select,
+.formsection textarea{
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 18px;
+  padding: 5px;
+
+}
+
+.formsection input:focus,
+.formsection select:focus,
+.formsection textarea:focus{
+  outline: 2px solid orange;
+}
+body{
+  background-color: rgb(152, 136, 106);
+}
+
+#btn{
+  background-color: #E8580A;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+
+}

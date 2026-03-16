@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tifstay Partner Registration form</title>
+  <link rel="stylesheet" href="partner.css">
+</head>
+<body>
+  <form class="formsection"  action="#" method="post" enctype="multipart/form-data">
+    <fieldset class="fieldsetone">
+      <legend> <b>Personal Information</b></legend>
+        <label for="firstname">First Name</label>
+        <input type="text" name="firstname"  required minlength="2" id="firstname" ><br><br>
+        <label for="lastname">Last Name</label>
+        <input type="text"  name="lastname"  required id="lastname"><br><br>
+        <label for="email">Email</label>
+        <input type="email"  name="email"  required id="email"><br><br>
+        <label for="phone">Phone No. </label>
+        <input type="tel" name="phone"   pattern="[0-9]{10}" required id="phone"><br><br>
+        <p><b>Service Type:</b></p>
+        <label for="hostel">Hostel Owner</label>
+        <input type="radio" name="service" id="hostel" value="hostel"><br>
+        <label for="tiffin">Tiffin Provider</label>
+        <input type="radio" name="service" id="tiffin" value="tiffin"><br>
+        <label for="both">Both</label>
+        <input type="radio" name="service" id="both" value="both"><br>
+    </fieldset><br>
+    <fieldset class="fieldsettwo">
+      <legend><b> Buisness Information</b></legend>
+      <label for="buisnessname">Buisness/Property Name: </label>
+      <input type="text"  name="buisnessname"  required id="buisnessname" ><br><br>
+      <label for="address">Full Address</label>
+      <textarea id="address" name="address"  required></textarea><br><br>
+      <label for="city">City</label>
+      <input type="text" name="city"   required id="city"><br><br>
+      <p><b>Select your State</b></p>
+      <select id="state" name="state">
+        <optgroup label="state">
+          <option>Maharashtra</option>
+          <option>Madhya Pradesh</option>
+          <option>Uttar Pradesh</option>
+          <option>Karnataka</option>
+          <option>Gujarat</option>
+          <option>Punjab</option>
+        </optgroup>
+      </select><br><br><br>
+      <label for="pincode">Pincode</label>
+      <input type="number" name="pincode" min="100000" max="999999" required id="pincode" aria-describedby="pincodeinfo">
+      <p>Pincode must be of 6 characters</p><br><br>
+      <label for="description">Brief Description</label>
+      <textarea id="description" name="description"  maxlength="500"></textarea><br><br>
+      <label for="years">Years in Business</label>
+      <input type="number" name="years"   min="0" max="50" id="years"><br><br>
+    </fieldset><br><br>
+    <fieldset>
+      <legend><b>Document Information</b></legend>
+      <label for="aadhaar">Buisness ID/ Aadhaar:</label>
+      <input type="file" name="aadhaar"   accept=".pdf, .jpg, .jpeg, .png" required id="aadhaar"><br><br>
+    </fieldset><br><br>
+    <input type="checkbox" name="terms"  tabindex="0" required id="terms">
+    <label for="terms">I agree to Tifstay's Partner Terms & Conditions</label><br><br>
+    <button type="submit" id="btn"  name="submit">Register</button>
+  </form>
+</body>
+</html>
